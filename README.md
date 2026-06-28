@@ -1,2 +1,7 @@
-# love-calculator-js
-A simple Love Calculator built with HTML and JavaScript that generates a compatibility percentage based on user input.
+# Love Calculator
+
+A simple JavaScript project that calculates a fun compatibility percentage based on two names.
+
+## Technologies Used
+- HTML5
+- JavaScript
